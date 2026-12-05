@@ -20,12 +20,12 @@
   "homepage": "https://github.com/cbrgm/focusmode-chrome-extension#readme",
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "chrome-types": "0.1.465",
+    "chrome-types": "0.1.467",
     "eslint": "10.16.0",
     "eslint-config-prettier": "10.1.9",
     "eslint-plugin-prettier": "5.5.7",
     "globals": "17.14.0",
-    "lint-staged": "17.6.2",
+    "lint-staged": "17.6.3",
     "prettier": "3.10.1"
   },
   "lint-staged": {
